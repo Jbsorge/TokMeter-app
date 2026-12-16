@@ -15,27 +15,44 @@ What did I just use? What did I just spend? How much have I got left? Should I p
 </div>
 
 ---
-## What's new in 0.2.7: built for shared Macs and busy providers
+## What's new in 0.2.8: all your accounts, your way
 
-- **TokMeter for every user of the Mac.** Every user who logs on to the Mac can install and run TokMeter independently, with their own settings and history. Each user sees the accounts signed in on their own login. **Use the same AI account on your work login and your personal login, and you'll see the same figures.**
+- **All your Claude accounts, side by side.** Work and personal Claude subscriptions each get their own figures. TokMeter can spot Claude sign-ins already saved on your Mac and **asks before showing them**: "Spotted 2 more Claude sign-ins". Signed in to the same subscription twice? It shows once, with its sign-in count, and is checked once. **ChatGPT accounts are next.**
 
-- **When a provider is busy.** If the provider says "too many requests", TokMeter is a proper doorman. Instead of letting everyone rush to the door at once, it spaces out the checks, in agreement with Anthropic or the other provider, and tells you who's limiting it and when it will try again. For example: "limited by Anthropic · next try 22:19". It keeps your last reading on screen and remembers the wait even after a restart.
+- **Name your accounts.** Call an account Work, Personal or anything you like. The menu bar keeps it short: **C** for one Claude account, **C1** and **C2** when you have two. The dropdown shows **Work [C1]**, so you always know which is which.
 
-- **Clear status at startup.** After a restart, your last figures stay on screen marked "checking…" while the fresh ones are brought to the table. TokMeter sips its coffee while the croissants arrive, with no needless sign-in requests.
+- **Your menu bar, your way.** A new Settings window lets you choose **up to four figures** for the menu bar, put them in your order, and drag the dropdown's cards into your order under Card order. **Hide what you don't need**; its history is kept. Right-click, or press and hold, the TokMeter figures to jump straight there.
 
-- **Sign-in reminders that don't get in the way.** If a sign-in needs renewing, you get a notification and a row you can click. Everything else keeps updating normally in the meantime.
+- **Find what's new.** For two weeks after updating in TokMeter, **click "What's new in 0.2.8"** near the top of the dropdown. It opens a What's new page in Settings with each new feature and where to find it.
 
-- **Surprise resets taken into account.** If a provider resets everyone's allowance in the middle of a period, TokMeter notices and counts your usage from the fresh start.
+- **Snails 🐌🐌🐌 and rockets 🚀🚀🚀: your weekly pace at a glance.** With suitable history, the weekly line tells you where you're heading three days into your allowance window. Without that history, TokMeter waits until its first reading in the window is three days old.<br>
+  **Snails 🐌🐌🐌:** you're on course to leave plenty unused. You have plenty of room: use it, and maximise your allowance usage.<br>
+  **Rockets 🚀🚀:** you're on course to use most of it, and three rockets 🚀🚀🚀 mean you'll hit your limit before the reset.<br>
+  Hover over them for a short explanation. Prefer plain numbers? Switch off "Weekly pace nudges 🐌 🚀" in the dropdown's Settings section.
 
-- **Cursor's new sign-in method supported.** macOS may ask once whether TokMeter can read it; say yes and you're set.
+- **Your main Claude history stays with you.** After updating, TokMeter links your earlier main-Claude history to the account proved by its first new reading, **even after a long gap**. The old files stay untouched; extra sign-ins keep their own history.
 
-- **Today and this month, side by side.** Hover over Claude, OpenAI, Gemini, Cursor extra usage or xAI to see today's figures next to the month's.
+- **Forecast and reality, clearly apart.** On the timeline, your real reading is a solid dot. When you're on course, the forecast is a **hollow ring** with its own "~" value; a red dot marks when you'd reach your limit.
 
-- **Fresh prices, including next month's.** Claude Fable 5.2, Gemini 4 Carbon and Gemini 4 Hydrogen are in, and TokMeter already knows about Google's December and January price changes.
+  <p align="center"><img src="images/0.2.8/forecast-on-course.png" width="400" alt="On course: the solid white dot is your latest reading; the dashed line and hollow ring show the forecast, about 20% used by the reset."><br><em>On course: the solid white dot is your latest reading; the dashed line and hollow ring show the forecast, about 20% used by the reset.</em></p>
 
-- **More reliable updates.** Updates now finish cleanly, whatever else your Mac is busy with.
+  <p align="center"><img src="images/0.2.8/forecast-hits-limit.png" width="400" alt="Heading for the limit: the red dot shows when you'd reach 100%, on Friday at 23:57."><br><em>Heading for the limit: the red dot shows when you'd reach 100%, on Friday at 23:57.</em></p>
 
-**Safety first.** Every user on a shared Mac keeps their own sign-ins, settings and history. TokMeter never peeks next door.
+- **Sign in to Claude in your browser.** "Sign in to Claude" opens Claude's own browser sign-in. Terminal is still there if you prefer it. **TokMeter never sees your password or sign-in code.**
+
+- **Calm when an account is resting.** An account you haven't used for a while keeps its last reading and time, **with no false alarms**. Once its window resets, the bar turns quietly grey until you use it again. And readings keep updating while the dropdown is open.
+
+- **Your Claude API figures stay on screen.** Anthropic sometimes asks apps to wait before reading API spend again. TokMeter waits as asked, **keeps your last figures on screen**, and one short line tells you when Anthropic asked it to try again.
+
+- **Check the key you're typing.** The eye beside a key field lets you check unsaved text. **It never reveals an already saved key**, and hides the text again when you save or leave the field.
+
+- **Safety & tips.** Clear headings and spacing make the short built-in page easier to scan. It explains how TokMeter keeps you safe and offers a few handy tips. **It works offline.**
+
+- **A festive touch.** Through December, little bells, a red bauble and holly lights decorate the dropdown. Not in the mood? Click **"Christmas off"** in the dropdown's Settings section. They pack themselves away on 1 January.
+
+- **OpenAI resets.** See how many resets are available and how many are ready to use now. **Hover over the reset line** for expiry dates and times, soonest first. Mac alerts, **all on by default**, tell you when a new reset arrives, when one is ready as your allowance reaches 80%, and 1 week, 3 days and 1 day before a reset expires. Switch any of them off in Settings → My subscriptions.
+
+**Safety first.** TokMeter only reads the sign-ins your apps have already saved and the keys you give it, **asks before showing any sign-in it finds**, and leaves signing in to the provider.
 
 ---
 ## What is TokMeter?
